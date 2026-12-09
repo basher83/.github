@@ -4,17 +4,17 @@
     "historical_card_count": 92,
     "public_count": 34,
     "excluded_count": 0,
-    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 6 repositories created after the card (98 total: 34 public, 64 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. Private content follows the approved strict publication boundary.",
+    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 7 repositories created after the card (99 total: 34 public, 65 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. 2026-12-07 added central-agentic-ops. Private content follows the approved strict publication boundary.",
     "visibility_evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
-    "private_count": 64,
-    "included_count": 98,
+    "private_count": 65,
+    "included_count": 99,
     "renovate_preset_extenders": {
       "count": 30,
       "observed_date": "2026-10-12",
       "source": "steward-inventory-2026-10-12",
       "note": "Non-archived basher83 repositories extending local>basher83/renovate-config per steward inventory."
     },
-    "added_since_card_count": 6
+    "added_since_card_count": 7
   },
   "sources": [
     {
@@ -906,6 +906,55 @@
         "Workflow declarations are not evidence of successful execution or full PR coverage.",
         "Effective Renovate policy after inherited preset resolution and platform/app settings is not evaluated.",
         "Approved adoption exceptions were not surveyed."
+      ]
+    },
+    {
+      "repository": "basher83/central-agentic-ops",
+      "visibility": {
+        "value": "private",
+        "observed_at": "2026-12-07T14:42:45+00:00",
+        "evidence": "https://api.github.com/repos/basher83/central-agentic-ops"
+      },
+      "observation": {
+        "revision": "961601ddd56715b300841e9e234ff2890bda1c68",
+        "observed_at": "2026-12-07T14:42:45+00:00",
+        "evidence": "https://github.com/basher83/central-agentic-ops/tree/961601ddd56715b300841e9e234ff2890bda1c68"
+      },
+      "management": {
+        "renovate": {
+          "state": "absent",
+          "extends": [],
+          "has_local_overrides": false
+        },
+        "workflows": {
+          "state": "observed",
+          "pr_workflow_declarations": true,
+          "shared_workflow_references": [],
+          "declared_check_names": [
+            "credentials",
+            "validate"
+          ]
+        },
+        "tools": {
+          "state": "absent",
+          "versions": []
+        }
+      },
+      "required_checks": {
+        "state": "observed",
+        "checks": [],
+        "observed_at": "2026-12-07T14:42:45+00:00",
+        "evidence": [
+          "https://api.github.com/repos/basher83/central-agentic-ops/rules/branches/main",
+          "https://api.github.com/repos/basher83/central-agentic-ops/branches/main/protection"
+        ]
+      },
+      "unknowns": [
+        "alternate_config_paths_not_surveyed",
+        "effective_policy_unknown",
+        "private_override_values_withheld",
+        "private_purpose_and_stack_withheld",
+        "runtime_unknown"
       ]
     },
     {
@@ -8264,6 +8313,17 @@
       "added_since_card_count": 6,
       "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
       "note": "Catch-up after PR #106: added 2 new private repositories under the strict private boundary; deleted card entries remain recorded via lifecycle."
+    },
+    {
+      "observed_date": "2026-12-07",
+      "standing": "canonical_repository_inventory",
+      "public_count": 34,
+      "private_count": 65,
+      "included_count": 99,
+      "excluded_count": 0,
+      "added_since_card_count": 7,
+      "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
+      "note": "Weekly refresh: added 1 new private repository under the strict private boundary; deleted card entries remain recorded via lifecycle."
     }
   ],
   "inventory_authority": {
