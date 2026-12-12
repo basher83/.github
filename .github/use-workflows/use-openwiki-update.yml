@@ -1,0 +1,22 @@
+# Copy to .github/workflows/openwiki-update.yml in a repo that has an openwiki/ directory.
+# Prerequisites and the preflight check: docs/workflows/openwiki.md.
+name: OpenWiki Update
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 0"
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  update:
+    uses: basher83/.github/.github/workflows/openwiki-update.yml@main
+    secrets:
+      TS_OAUTH_CLIENT_ID: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+      TS_AUDIENCE: ${{ secrets.TS_AUDIENCE }}
+      # Optional: traces the run to LangSmith. Omit in repos without this secret.
+      LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}

@@ -8,9 +8,10 @@ description = "Generate changelog from git commits"
 run = "git-cliff -o CHANGELOG.md"
 
 [tasks.ci]
-description = "Lint workflows and validate the repository inventory and generated overview"
+description = "Lint workflows and scripts and validate the repository inventory and generated overview"
 run = [
   "actionlint .github/workflows/*.yml .github/use-workflows/*.yml .github/workflow-templates/*.yml",
+  "shellcheck scripts/*.sh",
   "python3 portfolio/inventory.py --check",
   "python3 -m unittest discover -s portfolio -p 'test_*.py'",
 ]
