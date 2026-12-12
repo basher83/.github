@@ -59,10 +59,11 @@ for repo in "$@"; do
     if ! caller=$(printf '%s' "$encoded" | base64 --decode 2>/dev/null) || [ -z "$caller" ]; then
       report FAIL "$repo" "cannot decode .github/workflows/openwiki-update.yml"
     else
-      case "$caller" in
-        *"uses: $reusable"*) report OK "$repo" "openwiki-update.yml calls the shared workflow" ;;
-        *) report FAIL "$repo" "openwiki-update.yml is a local copy; replace it with .github/use-workflows/use-openwiki-update.yml" ;;
-      esac
+      if printf '%s\n' "$caller" | grep -Eq "^[[:space:]]+uses:[[:space:]]*['\"]?${reusable}"; then
+        report OK "$repo" "openwiki-update.yml calls the shared workflow"
+      else
+        report FAIL "$repo" "openwiki-update.yml is a local copy; replace it with .github/use-workflows/use-openwiki-update.yml"
+      fi
     fi
   else
     report FAIL "$repo" "no .github/workflows/openwiki-update.yml on $branch"

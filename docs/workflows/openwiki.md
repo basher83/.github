@@ -33,7 +33,8 @@ of the secrets in row 2 and of the optional secret.
 1. Bootstrap `openwiki/` locally with `openwiki code` and merge it by PR.
 2. Add the secrets and turn on the PR setting (rows 2 and 3).
 3. Copy the caller template to `.github/workflows/openwiki-update.yml`. Give the repository its
-   own cron minute or hour so runs do not all hit Aperture at once.
+   own cron minute or hour so runs do not all hit Aperture at once. Merge it by PR: the preflight
+   reads the default branch.
 4. Run the preflight from a machine whose `gh` token can read Actions settings:
 
    ```bash
@@ -55,3 +56,13 @@ run.
 
 Pass `model-id` from a caller only when that repository must differ from the default.
 Triangulum-Prime ran `gpt-6.2-sol` before migrating; pass it there until one default is chosen.
+
+## Troubleshooting
+
+- Preflight exit codes: `0` every check passed, `1` at least one `FAIL`, `2` no repository given.
+- `cannot list Actions secrets` or `cannot read Actions workflow permissions`: the `gh` token
+  cannot read repository settings. Run it where `gh` is signed in as the repository admin.
+- The run fails at "Connect to tailnet": check rows 2 and 4. The PR step is then skipped, so an
+  open `openwiki/update` PR is left as it was.
+- The run fails at "Create OpenWiki update pull request" with "not permitted to create or approve
+  pull requests": row 3 is off.

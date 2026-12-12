@@ -45,6 +45,8 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "26"
+          # Global tool install only; never require the caller's lockfile.
+          package-manager-cache: false
 
       - name: Install OpenWiki
         # mermaid + jsdom are optional; they add high-fidelity validation of Mermaid diagrams.
@@ -83,7 +85,9 @@ jobs:
 
       - name: Create OpenWiki update pull request
         id: create-pr
-        if: ${{ !cancelled() }}
+        # Only after OpenWiki actually ran: a skipped run (tailnet or install failure)
+        # would otherwise reset an open openwiki/update PR to the bare checkout.
+        if: ${{ !cancelled() && (steps.openwiki.outcome == 'success' || steps.openwiki.outcome == 'failure') }}
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
         with:
           add-paths: ${{ steps.paths.outputs.list }}
