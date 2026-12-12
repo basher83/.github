@@ -5,6 +5,11 @@
 # Needs a gh token that can read Actions settings and secret names (repo admin).
 set -uo pipefail
 
+if [ "$#" -eq 0 ]; then
+  echo "usage: $0 owner/repo [owner/repo ...]" >&2
+  exit 2
+fi
+
 reusable="basher83/.github/.github/workflows/openwiki-update.yml@"
 status=0
 
@@ -25,7 +30,7 @@ for repo in "$@"; do
     report FAIL "$repo" "no openwiki/ on $branch; bootstrap it with 'openwiki code' first"
   fi
 
-  if secrets=$(gh api "repos/$repo/actions/secrets" --jq '[.secrets[].name]|join(" ")' 2>/dev/null); then
+  if secrets=$(gh api "repos/$repo/actions/secrets?per_page=100" --jq '[.secrets[].name]|join(" ")' 2>/dev/null); then
     for name in TS_OAUTH_CLIENT_ID TS_AUDIENCE; do
       case " $secrets " in
         *" $name "*) report OK "$repo" "secret $name set" ;;
@@ -50,11 +55,15 @@ for repo in "$@"; do
     report FAIL "$repo" "cannot read Actions workflow permissions"
   fi
 
-  if caller=$(gh api "repos/$repo/contents/.github/workflows/openwiki-update.yml?ref=$branch" --jq .content 2>/dev/null | base64 --decode 2>/dev/null) && [ -n "$caller" ]; then
-    case "$caller" in
-      *"$reusable"*) report OK "$repo" "openwiki-update.yml calls the shared workflow" ;;
-      *) report FAIL "$repo" "openwiki-update.yml is a local copy; replace it with .github/use-workflows/use-openwiki-update.yml" ;;
-    esac
+  if encoded=$(gh api "repos/$repo/contents/.github/workflows/openwiki-update.yml?ref=$branch" --jq .content 2>/dev/null); then
+    if ! caller=$(printf '%s' "$encoded" | base64 --decode 2>/dev/null) || [ -z "$caller" ]; then
+      report FAIL "$repo" "cannot decode .github/workflows/openwiki-update.yml"
+    else
+      case "$caller" in
+        *"uses: $reusable"*) report OK "$repo" "openwiki-update.yml calls the shared workflow" ;;
+        *) report FAIL "$repo" "openwiki-update.yml is a local copy; replace it with .github/use-workflows/use-openwiki-update.yml" ;;
+      esac
+    fi
   else
     report FAIL "$repo" "no .github/workflows/openwiki-update.yml on $branch"
   fi

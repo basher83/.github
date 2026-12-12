@@ -5,7 +5,7 @@ the repository's `openwiki/` directory through the Aperture gateway on the tailn
 bot PR on the `openwiki/update` branch.
 
 - Shared workflow: [`.github/workflows/openwiki-update.yml`](../../.github/workflows/openwiki-update.yml)
-  holds every setting: action pins, Node version, OpenWiki version, provider, gateway URL, the
+  holds every setting except the schedule: action pins, Node version, OpenWiki version, provider, gateway URL, the
   default model and the PR step.
 - Caller template: [`.github/use-workflows/use-openwiki-update.yml`](../../.github/use-workflows/use-openwiki-update.yml).
   A repository keeps only its schedule, permissions and secret wiring.
@@ -47,6 +47,11 @@ OpenWiki writes `.github/workflows/openwiki-update.yml` only when the file is mi
 
 ## Changing a setting
 
-Change the shared workflow here. Callers use `@main`, so the next scheduled run in every
-repository picks the change up. Pass `model-id` from a caller only when that repository must
-differ from the default.
+Change the shared workflow here. The template references `@main`, but repositories that extend
+`local>basher83/renovate-config` get `pinDigests` for actions, so Renovate pins the reference to a
+commit SHA and later opens digest PRs that its preset auto-merges (precedent: virgo-core's
+`use-sync-labels.yml`). A change reaches a repository when its digest PR merges, not on the next
+run.
+
+Pass `model-id` from a caller only when that repository must differ from the default.
+Triangulum-Prime ran `gpt-6.2-sol` before migrating; pass it there until one default is chosen.
