@@ -1,5 +1,5 @@
-# Copy to .github/workflows/openwiki-update.yml in a repo that has an openwiki/ directory.
-# Prerequisites and the preflight check: docs/workflows/openwiki.md.
+# Example caller of the shared OpenWiki workflow.
+# Contract (inputs, secrets, dependencies, failures): docs/workflows/openwiki.md in basher83/.github.
 name: OpenWiki Update
 
 on:

@@ -1,6 +1,5 @@
-# Reusable OpenWiki update: regenerates the caller's openwiki/ directory through the
-# Aperture gateway on the tailnet and opens (or refreshes) a bot PR on openwiki/update.
-# Callers keep only the schedule, permissions and secret wiring; see docs/workflows/openwiki.md.
+# Reusable OpenWiki update. Contract (inputs, secrets, dependencies, failures):
+# docs/workflows/openwiki.md
 name: OpenWiki Update
 
 on:
@@ -9,7 +8,7 @@ on:
       model-id:
         description: Model id served by Aperture (OPENWIKI_MODEL_ID).
         type: string
-        default: gpt-6.1-sol
+        default: gpt-6.2-sol
     secrets:
       TS_OAUTH_CLIENT_ID:
         required: true
