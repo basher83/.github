@@ -75,10 +75,11 @@ jobs:
       - name: List OpenWiki update paths
         id: paths
         if: ${{ !cancelled() }}
-        # CLAUDE.md and the caller's workflow file are listed only when present:
-        # git add fails on a missing path and then stages nothing.
+        # Optional paths are listed only when present: git add fails on a missing
+        # path and then stages nothing.
         run: |
-          paths=openwiki,AGENTS.md
+          paths=openwiki
+          if [ -e AGENTS.md ]; then paths="$paths,AGENTS.md"; fi
           if [ -e .github/workflows/openwiki-update.yml ]; then paths="$paths,.github/workflows/openwiki-update.yml"; fi
           if [ -e CLAUDE.md ]; then paths="$paths,CLAUDE.md"; fi
           echo "list=$paths" >> "$GITHUB_OUTPUT"
