@@ -1,0 +1,22 @@
+# Example caller of the shared OpenWiki workflow.
+# Contract (inputs, secrets, dependencies, failures): docs/workflows/openwiki.md in basher83/.github.
+name: OpenWiki Update
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 0"
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  update:
+    uses: basher83/.github/.github/workflows/openwiki-update.yml@main
+    secrets:
+      TS_OAUTH_CLIENT_ID: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+      TS_AUDIENCE: ${{ secrets.TS_AUDIENCE }}
+      # Optional: tracing turns on only when this secret has a value.
+      LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}

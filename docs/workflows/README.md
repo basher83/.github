@@ -8,6 +8,7 @@ This directory contains detailed documentation for all available reusable GitHub
 |--------|----------|-------------|------|---------------|
 | ✅ | **Sync Labels** | Standardize repository labels across projects | `sync-labels.yml` | [Details](#sync-labels) |
 | ✅ | **Tailscale Connect** | Connect GitHub runners to Tailscale tailnet | `tailscale-connect-to-tailnet.yml` | [Details](#tailscale-connect) |
+| 🚧 | **OpenWiki Update** | Regenerate `openwiki/` via Aperture and open a bot PR | `openwiki-update.yml` | [openwiki.md](openwiki.md) |
 | 🚧 | **Python Quality** | Comprehensive Python CI/CD pipeline | `python-quality.yml` | [python.md](python.md) |
 | 🚧 | **Ansible Lint** | Ansible playbook validation and linting | `ansible-lint.yml` | [ansible.md](ansible.md) |
 | 📋 | **Docker Build** | Multi-platform Docker builds with security | `docker-build-push.yml` | [docker.md](docker.md) |
