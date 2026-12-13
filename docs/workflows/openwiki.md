@@ -38,7 +38,8 @@ One run at a time per calling repository.
    Responses API. A failure here does not stop the job, so pages completed before it are kept.
 6. **Remove transient OpenWiki run state** (`openwiki/.run.json`).
 7. **Create OpenWiki update pull request** on `openwiki/update` with `openwiki/`, `AGENTS.md`,
-   `CLAUDE.md` when present, and the caller's workflow file. Skipped when step 5 did not run.
+   and, when present, `CLAUDE.md` and `.github/workflows/openwiki-update.yml`. Skipped when step 5
+   did not run.
 8. **Annotate** the run with the pull request URL.
 9. **Propagate OpenWiki failure**: the job fails if step 5 failed.
 
