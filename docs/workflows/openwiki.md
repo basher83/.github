@@ -47,7 +47,7 @@ One run at a time per calling repository. Step names match the Actions UI.
    `.github/workflows/openwiki-update.yml` when each exists.
 8. **Create OpenWiki update pull request** on `openwiki/update` from those paths. Skipped when
    step 5 did not run.
-9. **Annotate** the run with the pull request URL.
+9. **Annotate OpenWiki update pull request**: adds a notice annotation with the pull request URL.
 10. **Propagate OpenWiki failure**: the job fails if step 5 failed.
 
 ## Dependencies outside this repository
