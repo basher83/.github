@@ -16,7 +16,7 @@ PRIVATE_UNKNOWNS = {
     'private_override_values_withheld', 'alternate_config_paths_not_surveyed',
     'tree_query_failed', 'file_query_failed', 'tool_config_parse_failed',
     'tool_value_withheld', 'config_parse_failed', 'preset_reference_withheld',
-    'check_name_withheld', 'workflow_reference_withheld',
+    'check_name_withheld', 'workflow_reference_withheld', 'deleted_from_github',
     'required_check_name_withheld', 'required_checks_query_failed',
 }
 

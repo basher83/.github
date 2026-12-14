@@ -135,6 +135,14 @@ class InventoryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 inventory.validate(data)
 
+    def test_private_deleted_marker_is_allowlisted_code_only(self):
+        data = private_sample()
+        data['repositories'][0]['unknowns'] = ['deleted_from_github', 'runtime_unknown']
+        inventory.validate(data)
+        data['repositories'][0]['lifecycle'] = {'development_status': 'deleted_from_github'}
+        with self.assertRaisesRegex(ValueError, 'publication boundary'):
+            inventory.validate(data)
+
     def test_private_unknown_required_checks_need_reason(self):
         data = private_sample()
         del data['repositories'][0]['required_checks']['reason']

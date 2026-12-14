@@ -7,7 +7,7 @@ Canonical data: [repositories.yaml](repositories.yaml). This YAML file uses JSON
 
 `portfolio/repositories.yaml` is the canonical repository inventory (since 2026-10-13). **Owner:** GitHub steward (automation agent). **Refresh:** GitHub steward opens PRs against portfolio/repositories.yaml using read-only inventory captures. **Freshness:** Weekly check against live GitHub state. [Decision evidence](https://github.com/basher83/.github/pull/101).
 
-The 2026-10-06 card contained 92 entries; 7 repositories created after the card were added by later refreshes. Visibility was checked on 2026-10-09 to 2026-12-07; 99 entries are included (34 public, 65 private), with 0 excluded. Central Renovate preset extenders (non-archived basher83): 30 as of 2026-10-12 ([steward-inventory-2026-10-12](https://github.com/basher83/renovate-config/blob/13e6a1a64d869a872d489a8fa19d8b59d362ee37/sources/evaluate/2026-10-12-d017-consumer-inventory.json)). The initial public-only restriction was superseded by the operator-approved publication boundary below.
+The 2026-10-06 card contained 92 entries; 9 repositories created after the card were added by later refreshes. Visibility was checked on 2026-10-09 to 2026-12-14; 101 entries are included (34 public, 67 private), with 0 excluded. Central Renovate preset extenders (non-archived basher83): 30 as of 2026-10-12 ([steward-inventory-2026-10-12](https://github.com/basher83/renovate-config/blob/13e6a1a64d869a872d489a8fa19d8b59d362ee37/sources/evaluate/2026-10-12-d017-consumer-inventory.json)). The initial public-only restriction was superseded by the operator-approved publication boundary below.
 
 ## Publication boundary
 
@@ -28,16 +28,16 @@ Renovate fields record direct presets and local configuration only. Inherited pr
 | Field | Populated | Unknown / limit |
 | --- | ---: | --- |
 | Public purpose, archive/fork flags, revision/date | 34 | Frameworks and development stage unknown for all |
-| Repository identity / visibility | 99 | 65 private entries publish bounded management facts only |
-| Private workflow/config survey | 61 | 4 unknown |
-| Private direct Renovate config | 22 present | 39 absent; 4 unknown |
-| Private tool versions | 16 repositories | Values outside safe version syntax are withheld; alternate tool manifests not surveyed |
+| Repository identity / visibility | 101 | 67 private entries publish bounded management facts only |
+| Private workflow/config survey | 63 | 4 unknown |
+| Private direct Renovate config | 22 present | 41 absent; 4 unknown |
+| Private tool versions | 17 repositories | Values outside safe version syntax are withheld; alternate tool manifests not surveyed |
 | Private unpinned tool versions | 8 repositories | 35 tool entries use latest/stable/lts, partial or wildcard versions; recorded as observed, not approved |
 | Public primary language | 29 | 5 unknown |
 | Public workflow declarations | 33 | 1 unknown; 20 declare PR triggers |
 | Public direct Renovate config | 25 present | 8 absent in searched paths; 1 unknown; effective policy unknown for all |
-| Required status checks | 97 | 2 unknown; 1 have required checks |
-| Runtime results / approved adoption exceptions | 0 | 99 unknown |
+| Required status checks | 99 | 2 unknown; 1 have required checks |
+| Runtime results / approved adoption exceptions | 0 | 101 unknown |
 
 ## Public repositories
 
@@ -471,6 +471,7 @@ Purpose, language/stack, internal paths, filters and override contents are withh
 | [agent-skills-factory](https://github.com/basher83/agent-skills-factory) | observed / central | no | none observed | none |
 | [agent-vault-design](https://github.com/basher83/agent-vault-design) | absent | no | none observed | none |
 | [agentic-engineering](https://github.com/basher83/agentic-engineering) | absent | no | none observed | none |
+| [Andromeda-Array](https://github.com/basher83/Andromeda-Array) | absent | yes (declaration) | none observed | none |
 | [arscontexta](https://github.com/basher83/arscontexta) | absent | no | none observed | none |
 | [autonomous-agent-systems](https://github.com/basher83/autonomous-agent-systems) | absent | no | none observed | none |
 | [blake-os-bootstrap](https://github.com/basher83/blake-os-bootstrap) | unknown | unknown | unknown | unknown |
@@ -508,6 +509,7 @@ Purpose, language/stack, internal paths, filters and override contents are withh
 | [pi-dev-config](https://github.com/basher83/pi-dev-config) | observed / central | yes (declaration) | none observed | none |
 | [pi-paneworks](https://github.com/basher83/pi-paneworks) | unknown | unknown | unknown | none |
 | [pi-upstream-crew](https://github.com/basher83/pi-upstream-crew) | absent | no | none observed | none |
+| [pplx-github-agentic-execution](https://github.com/basher83/pplx-github-agentic-execution) | absent | no | none observed | none |
 | [pplx-tool-research-workbench](https://github.com/basher83/pplx-tool-research-workbench) | absent | no | none observed | none |
 | [prompting-eval-workbench](https://github.com/basher83/prompting-eval-workbench) | observed / central | yes (declaration) | none observed | none |
 | [research-polish](https://github.com/basher83/research-polish) | absent | no | none observed | none |
@@ -590,6 +592,21 @@ Observed 2026-10-09T20:45:43.616446+00:00; [revision d10f795ad768](https://githu
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/agentic-engineering/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/agentic-engineering/branches/main/protection).
 - Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+
+### basher83/Andromeda-Array (private)
+
+Observed 2026-12-14T14:45:32+00:00; [revision db8eee81343d](https://github.com/basher83/Andromeda-Array/tree/db8eee81343d5a708b4d581bf7737d2e464b1787). [Visibility API](https://api.github.com/repos/basher83/Andromeda-Array).
+
+- Renovate: absent; local overrides present: False. Override contents withheld.
+- Workflow survey: observed; PR declaration: True.
+- Declared check names: `Check`. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
+- Tool version survey: observed.
+- Tool `actionlint`: `1.7.12`. [Evidence](https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml).
+- Tool `check-jsonschema`: `0.40.0`. [Evidence](https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml).
+- Tool `rumdl`: `0.2.37`. [Evidence](https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml).
+- Tool `shellcheck`: `0.11.0`. [Evidence](https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml).
+- Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/Andromeda-Array/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/Andromeda-Array/branches/main/protection).
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`, `tool_value_withheld`.
 
 ### basher83/arscontexta (private)
 
@@ -1047,6 +1064,17 @@ Observed 2026-10-09T20:45:52.914307+00:00; [revision 5ed1a1086ecc](https://githu
 - Declared check names: none observed. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/pi-upstream-crew/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/pi-upstream-crew/branches/main/protection).
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+
+### basher83/pplx-github-agentic-execution (private)
+
+Observed 2026-12-14T14:45:32+00:00; [revision eb7d3c3e8135](https://github.com/basher83/pplx-github-agentic-execution/tree/eb7d3c3e81359a13025aa4feb27f7d96795efa92). [Visibility API](https://api.github.com/repos/basher83/pplx-github-agentic-execution).
+
+- Renovate: absent; local overrides present: False. Override contents withheld.
+- Workflow survey: observed; PR declaration: False.
+- Declared check names: none observed. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
+- Tool version survey: absent.
+- Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/pplx-github-agentic-execution/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/pplx-github-agentic-execution/branches/main/protection).
 - Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/pplx-tool-research-workbench (private)
