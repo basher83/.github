@@ -4,17 +4,17 @@
     "historical_card_count": 92,
     "public_count": 34,
     "excluded_count": 0,
-    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 7 repositories created after the card (99 total: 34 public, 65 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. 2026-12-07 added central-agentic-ops. Private content follows the approved strict publication boundary.",
+    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 9 repositories created after the card (101 total: 34 public, 67 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. 2026-12-07 added central-agentic-ops. 2026-12-14 added Andromeda-Array and pplx-github-agentic-execution. As checked on 2026-12-18, 17 entries (11 public, 6 private) return 404; all are recorded as deleted_from_github but remain counted. Private content follows the approved strict publication boundary.",
     "visibility_evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
-    "private_count": 65,
-    "included_count": 99,
+    "private_count": 67,
+    "included_count": 101,
     "renovate_preset_extenders": {
       "count": 30,
       "observed_date": "2026-10-12",
       "source": "steward-inventory-2026-10-12",
       "note": "Non-archived basher83 repositories extending local>basher83/renovate-config per steward inventory."
     },
-    "added_since_card_count": 7
+    "added_since_card_count": 9
   },
   "sources": [
     {
@@ -595,7 +595,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -665,7 +665,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -1044,7 +1044,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -1768,7 +1768,7 @@
       },
       "lifecycle": {
         "archived": true,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -1862,7 +1862,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -2760,7 +2760,7 @@
       },
       "lifecycle": {
         "archived": true,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -3284,7 +3284,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -3501,7 +3501,7 @@
       },
       "lifecycle": {
         "archived": true,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -4205,7 +4205,7 @@
       },
       "lifecycle": {
         "archived": false,
-        "development_status": null
+        "development_status": "deleted_from_github"
       },
       "fork": false,
       "renovate": {
@@ -4682,6 +4682,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -4733,6 +4734,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -4820,6 +4822,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -5049,6 +5052,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -5100,6 +5104,76 @@
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
         "runtime_unknown"
+      ]
+    },
+    {
+      "repository": "basher83/Andromeda-Array",
+      "visibility": {
+        "value": "private",
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": "https://api.github.com/repos/basher83/Andromeda-Array"
+      },
+      "observation": {
+        "revision": "db8eee81343d5a708b4d581bf7737d2e464b1787",
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": "https://github.com/basher83/Andromeda-Array/tree/db8eee81343d5a708b4d581bf7737d2e464b1787"
+      },
+      "management": {
+        "renovate": {
+          "state": "absent",
+          "extends": [],
+          "has_local_overrides": false
+        },
+        "workflows": {
+          "state": "observed",
+          "pr_workflow_declarations": true,
+          "shared_workflow_references": [],
+          "declared_check_names": [
+            "Check"
+          ]
+        },
+        "tools": {
+          "state": "observed",
+          "versions": [
+            {
+              "tool": "actionlint",
+              "version": "1.7.12",
+              "evidence": "https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml"
+            },
+            {
+              "tool": "check-jsonschema",
+              "version": "0.40.0",
+              "evidence": "https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml"
+            },
+            {
+              "tool": "rumdl",
+              "version": "0.2.37",
+              "evidence": "https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml"
+            },
+            {
+              "tool": "shellcheck",
+              "version": "0.11.0",
+              "evidence": "https://github.com/basher83/Andromeda-Array/blob/db8eee81343d5a708b4d581bf7737d2e464b1787/mise.toml"
+            }
+          ]
+        }
+      },
+      "required_checks": {
+        "state": "observed",
+        "checks": [],
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": [
+          "https://api.github.com/repos/basher83/Andromeda-Array/rules/branches/main",
+          "https://api.github.com/repos/basher83/Andromeda-Array/branches/main/protection"
+        ]
+      },
+      "unknowns": [
+        "alternate_config_paths_not_surveyed",
+        "effective_policy_unknown",
+        "private_override_values_withheld",
+        "private_purpose_and_stack_withheld",
+        "runtime_unknown",
+        "tool_value_withheld"
       ]
     },
     {
@@ -7373,6 +7447,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -7419,6 +7494,7 @@
       },
       "unknowns": [
         "alternate_config_paths_not_surveyed",
+        "deleted_from_github",
         "effective_policy_unknown",
         "private_override_values_withheld",
         "private_purpose_and_stack_withheld",
@@ -7958,6 +8034,52 @@
       ]
     },
     {
+      "repository": "basher83/pplx-github-agentic-execution",
+      "visibility": {
+        "value": "private",
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": "https://api.github.com/repos/basher83/pplx-github-agentic-execution"
+      },
+      "observation": {
+        "revision": "eb7d3c3e81359a13025aa4feb27f7d96795efa92",
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": "https://github.com/basher83/pplx-github-agentic-execution/tree/eb7d3c3e81359a13025aa4feb27f7d96795efa92"
+      },
+      "management": {
+        "renovate": {
+          "state": "absent",
+          "extends": [],
+          "has_local_overrides": false
+        },
+        "workflows": {
+          "state": "observed",
+          "pr_workflow_declarations": false,
+          "shared_workflow_references": [],
+          "declared_check_names": []
+        },
+        "tools": {
+          "state": "absent",
+          "versions": []
+        }
+      },
+      "required_checks": {
+        "state": "observed",
+        "checks": [],
+        "observed_at": "2026-12-14T14:45:32+00:00",
+        "evidence": [
+          "https://api.github.com/repos/basher83/pplx-github-agentic-execution/rules/branches/main",
+          "https://api.github.com/repos/basher83/pplx-github-agentic-execution/branches/main/protection"
+        ]
+      },
+      "unknowns": [
+        "alternate_config_paths_not_surveyed",
+        "effective_policy_unknown",
+        "private_override_values_withheld",
+        "private_purpose_and_stack_withheld",
+        "runtime_unknown"
+      ]
+    },
+    {
       "repository": "basher83/pplx-tool-research-workbench",
       "visibility": {
         "value": "private",
@@ -8324,6 +8446,28 @@
       "added_since_card_count": 7,
       "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
       "note": "Weekly refresh: added 1 new private repository under the strict private boundary; deleted card entries remain recorded via lifecycle."
+    },
+    {
+      "observed_date": "2026-12-14",
+      "standing": "canonical_repository_inventory",
+      "public_count": 34,
+      "private_count": 67,
+      "included_count": 101,
+      "excluded_count": 0,
+      "added_since_card_count": 9,
+      "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
+      "note": "Weekly refresh: added 2 new private repositories under the strict private boundary. 15 entries (9 public, 6 private) return 404 from the GitHub API and are recorded as deleted_from_github (public via lifecycle.development_status; private via the deleted_from_github unknowns code) while remaining counted, as for earlier deleted card entries."
+    },
+    {
+      "observed_date": "2026-12-18",
+      "standing": "canonical_repository_inventory",
+      "public_count": 34,
+      "private_count": 67,
+      "included_count": 101,
+      "excluded_count": 0,
+      "added_since_card_count": 9,
+      "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
+      "note": "Correction to the 2026-12-14 note, whose markers were not applied. A read-only per-repository API check of all 101 entries found 17 returning 404: arscontexta-1 and claw-code (marked since 2026-10-13) plus the 9 public and 6 private entries the 2026-12-14 note counts. The owner listing returned the other 84 and none of the 17. Those 15 are now marked deleted_from_github (public via lifecycle.development_status; private via the deleted_from_github unknowns code) and remain counted."
     }
   ],
   "inventory_authority": {
