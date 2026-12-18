@@ -47,34 +47,34 @@ Renovate fields record direct presets and local configuration only. Inherited pr
 | [.github-private](https://github.com/basher83/.github-private) | unarchived | unknown | Write-up of a Copilot prompt-engineering experiment ("The Emotional Journey of Copilot"). (inferred) | no | none |
 | [andromeda-orchestration](https://github.com/basher83/andromeda-orchestration) | archived | Jinja | Ansible homelab automation on Consul, Nomad, and Vault over Proxmox. (inferred) | yes (declaration) | none |
 | [arscontexta-1](https://github.com/basher83/arscontexta-1) | unarchived, deleted_from_github, fork | Shell | Claude Code plugin that builds a personal markdown "second brain" from conversation. | no | none |
-| [assets](https://github.com/basher83/assets) | unarchived | HTML | Central store for GitHub images and visual assets. | no | none |
-| [automation-scripts](https://github.com/basher83/automation-scripts) | unarchived | Shell | Bash automation scripts for DevOps and sysadmin tasks. (inferred) | yes (declaration) | none |
+| [assets](https://github.com/basher83/assets) | unarchived, deleted_from_github | HTML | Central store for GitHub images and visual assets. | no | none |
+| [automation-scripts](https://github.com/basher83/automation-scripts) | unarchived, deleted_from_github | Shell | Bash automation scripts for DevOps and sysadmin tasks. (inferred) | yes (declaration) | none |
 | [basher83](https://github.com/basher83/basher83) | unarchived | unknown | GitHub profile README. (inferred) | no | none |
 | [claw-code](https://github.com/basher83/claw-code) | unarchived, deleted_from_github, fork | unknown | Fork of a hugely starred AI coding-agent harness, being rewritten in Rust. | no | none |
-| [docs](https://github.com/basher83/docs) | unarchived | Shell | Personal docs and notes for projects and the homelab. | yes (declaration) | none |
+| [docs](https://github.com/basher83/docs) | unarchived, deleted_from_github | Shell | Personal docs and notes for projects and the homelab. | yes (declaration) | none |
 | [domain-chassis](https://github.com/basher83/domain-chassis) | unarchived | Python | Shared operating method for all domains: gates, session context, document review. | no | none |
 | [dotfiles](https://github.com/basher83/dotfiles) | unarchived | Shell | Personal dotfiles. (inferred) | no | none |
 | [forgeflare](https://github.com/basher83/forgeflare) | unarchived | Rust | Rust coding agent built on Claude, shipped as a single binary. (inferred) | yes (declaration) | none |
 | [forgeflare-hooks](https://github.com/basher83/forgeflare-hooks) | unarchived | Rust | Forgeflare variant with a programmable hook system for steering the agent. (inferred) | yes (declaration) | none |
 | [github-actions](https://github.com/basher83/github-actions) | unarchived | unknown | Reusable GitHub Actions workflows for basher83 repos. | no | none |
-| [Hallowbranch-Restore](https://github.com/basher83/Hallowbranch-Restore) | archived | TypeScript | Family photo restoration. | yes (declaration) | none |
-| [hello-komodo](https://github.com/basher83/hello-komodo) | unarchived | Shell | Ansible repo that manages Komodo. | no | none |
+| [Hallowbranch-Restore](https://github.com/basher83/Hallowbranch-Restore) | archived, deleted_from_github | TypeScript | Family photo restoration. | yes (declaration) | none |
+| [hello-komodo](https://github.com/basher83/hello-komodo) | unarchived, deleted_from_github | Shell | Ansible repo that manages Komodo. | no | none |
 | [Hercules-Power-Templates](https://github.com/basher83/Hercules-Power-Templates) | unarchived | Shell | Bash scripts that create Proxmox VM templates. | no | none |
 | [lunar-claude](https://github.com/basher83/lunar-claude) | unarchived | Python | Personal Claude Code configuration. | yes (declaration) | none |
 | [lunar-research](https://github.com/basher83/lunar-research) | unarchived | Shell | Claude Code plugin for multi-agent research with a synthesizer agent. | no | none |
 | [mothership-gitops](https://github.com/basher83/mothership-gitops) | unarchived | TypeScript | GitOps manifests for the talos-prod-01 Kubernetes cluster. | yes (declaration) | none |
 | [omni-infra-provider-proxmox](https://github.com/basher83/omni-infra-provider-proxmox) | unarchived, fork | Go | Proxmox infrastructure provider for Sidero Omni. | yes (declaration) | none |
 | [Omni-Scale](https://github.com/basher83/Omni-Scale) | unarchived | Shell | Deploys Sidero Omni (Kubernetes management) behind Tailscale with Auth0 login. | yes (declaration) | none |
-| [Proxmox-OpenAPI](https://github.com/basher83/Proxmox-OpenAPI) | archived | JavaScript | OpenAPI specs for Proxmox VE and Proxmox Backup Server. | no | none |
+| [Proxmox-OpenAPI](https://github.com/basher83/Proxmox-OpenAPI) | archived, deleted_from_github | JavaScript | OpenAPI specs for Proxmox VE and Proxmox Backup Server. | no | none |
 | [ProxmoxMCP](https://github.com/basher83/ProxmoxMCP) | archived, fork | Python | MCP server for Proxmox. | yes (declaration) | none |
 | [ProxSyncBox](https://github.com/basher83/ProxSyncBox) | unarchived, fork | Python | Desktop app that syncs Proxmox VMs, containers, and nodes into NetBox. | yes (declaration) | none |
-| [radiant-filament](https://github.com/basher83/radiant-filament) | unarchived | Python | CLI tool for Google Gemini Deep Research. (inferred) | yes (declaration) | none |
+| [radiant-filament](https://github.com/basher83/radiant-filament) | unarchived, deleted_from_github | Python | CLI tool for Google Gemini Deep Research. (inferred) | yes (declaration) | none |
 | [renovate-config](https://github.com/basher83/renovate-config) | unarchived | Python | Personal Renovate dependency-update presets. | yes (declaration) | none |
-| [Sombrero-Edge-Control](https://github.com/basher83/Sombrero-Edge-Control) | archived | Shell | Terraform for the IaC control-node VM. | yes (declaration) | none |
+| [Sombrero-Edge-Control](https://github.com/basher83/Sombrero-Edge-Control) | archived, deleted_from_github | Shell | Terraform for the IaC control-node VM. | yes (declaration) | none |
 | [Supernova-MicroK8s-Infra](https://github.com/basher83/Supernova-MicroK8s-Infra) | unarchived | HCL | Terraform and Ansible for a MicroK8s cluster. | yes (declaration) | none |
 | [tailnet-microservices](https://github.com/basher83/tailnet-microservices) | unarchived | Rust | Single-binary Rust services with built-in Tailscale networking. | yes (declaration) | none |
 | [the-agent-toolshed](https://github.com/basher83/the-agent-toolshed) | unarchived | unknown | Tools, prompts, and experiments for agentic workflows (3I workshop). | unknown | none |
-| [Triangulum-Prime](https://github.com/basher83/Triangulum-Prime) | unarchived | HCL | Main homelab Terraform repo, integrated with Scalr. | no | none |
+| [Triangulum-Prime](https://github.com/basher83/Triangulum-Prime) | unarchived, deleted_from_github | HCL | Main homelab Terraform repo, integrated with Scalr. | no | none |
 | [Virgo-Core](https://github.com/basher83/Virgo-Core) | unarchived | HCL | Integration of Proxmox, NetBox, and PowerDNS. | yes (declaration) | none |
 | [Zammad-MCP](https://github.com/basher83/Zammad-MCP) | unarchived | Python | MCP server letting AI assistants work with Zammad tickets, users, and orgs. | yes (declaration) | security-scan, test-and-coverage |
 
@@ -580,7 +580,7 @@ Observed 2026-10-09T20:45:43.613875+00:00; [revision cee1e067b719](https://githu
 - Tool `python`: `latest` (unpinned). [Evidence](https://github.com/basher83/agent-vault-design/blob/cee1e067b7194711b5a7dde9b73e20a9224bd258/mise.toml).
 - Tool `uv`: `latest` (unpinned). [Evidence](https://github.com/basher83/agent-vault-design/blob/cee1e067b7194711b5a7dde9b73e20a9224bd258/mise.toml).
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/agent-vault-design/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/agent-vault-design/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`, `tool_value_withheld`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`, `tool_value_withheld`.
 
 ### basher83/agentic-engineering (private)
 
@@ -814,7 +814,7 @@ Observed 2026-10-09T20:45:48.319043+00:00; [revision 1ce3d802ff90](https://githu
 - Declared check names: none observed. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/Hashtopolis-agent/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/Hashtopolis-agent/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/homelab-factory (private)
 
@@ -860,7 +860,7 @@ Observed 2026-10-09T20:45:48.631731+00:00; [revision 09581ef4156f](https://githu
 - Declared check names: none observed. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/IaC_homelab/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/IaC_homelab/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/lab-operations (private)
 
@@ -1236,7 +1236,7 @@ Observed 2026-10-09T20:45:56.142789+00:00; [revision 1242283aa7a7](https://githu
 - Declared check names: `Build Packer Images`, `Cleanup on Failure`, `Deploy to Development`, `Deploy to Production`, `Deploy to Staging`, `Disaster Recovery`, `Health Check`, `Test Configuration Matrix`, `Update Dependencies`, `Validate Configuration`, `Validate Pull Request`. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/scalr-hashistack/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/scalr-hashistack/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/scalr-policy (private)
 
@@ -1247,7 +1247,7 @@ Observed 2026-10-09T20:45:56.313858+00:00; [revision f04eac017baf](https://githu
 - Declared check names: none observed. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/scalr-policy/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/scalr-policy/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/searchmark (private)
 
@@ -1318,7 +1318,7 @@ Observed 2026-10-14T06:46:13+00:00; [revision 91f238e13392](https://github.com/b
 - Declared check names: `ansible-lint`, `dependency-review`, `docker-lint`, `docs-check`, `label`, `lint-scripts`, `stale`, `sync-labels`, `terraform-lint`, `trufflehog`. Job IDs/names only; matrix-expanded/reusable check names are not resolved.
 - Tool version survey: absent.
 - Required checks: none. [API evidence 1](https://api.github.com/repos/basher83/The-Mothership-Homelab/rules/branches/main) [API evidence 2](https://api.github.com/repos/basher83/The-Mothership-Homelab/branches/main/protection).
-- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
+- Unknown/withheld categories: `alternate_config_paths_not_surveyed`, `deleted_from_github`, `effective_policy_unknown`, `private_override_values_withheld`, `private_purpose_and_stack_withheld`, `runtime_unknown`.
 
 ### basher83/the-range (private)
 
