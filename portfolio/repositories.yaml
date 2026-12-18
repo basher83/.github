@@ -4,7 +4,7 @@
     "historical_card_count": 92,
     "public_count": 34,
     "excluded_count": 0,
-    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 9 repositories created after the card (101 total: 34 public, 67 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. 2026-12-07 added central-agentic-ops. 2026-12-14 added Andromeda-Array and pplx-github-agentic-execution; 15 more entries (9 public, 6 private) now return 404, 17 in all with arscontexta-1 and claw-code from 2026-10-13; all 17 are recorded as deleted_from_github but remain counted. Private content follows the approved strict publication boundary.",
+    "definition": "All 92 entries in the historical 2026-10-06 card remain included, plus 9 repositories created after the card (101 total: 34 public, 67 private). Management facts refreshed on 2026-10-13 from the GitHub steward read-only inventory and live GitHub API checks; 2026-10-14 weekly refresh re-verified all accessible repositories live and updated drifted records. 2026-11-11 added pplx-tool-research-workbench. 2026-11-24 added homelab-infrastructure and test-github-workflows-investigation-. 2026-12-07 added central-agentic-ops. 2026-12-14 added Andromeda-Array and pplx-github-agentic-execution. As checked on 2026-12-18, 17 entries (11 public, 6 private) return 404; all are recorded as deleted_from_github but remain counted. Private content follows the approved strict publication boundary.",
     "visibility_evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
     "private_count": 67,
     "included_count": 101,
@@ -8456,7 +8456,18 @@
       "excluded_count": 0,
       "added_since_card_count": 9,
       "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
-      "note": "Weekly refresh: added 2 new private repositories under the strict private boundary. 15 more entries (9 public, 6 private) return 404 from the GitHub API (17 in all with arscontexta-1 and claw-code) and are recorded as deleted_from_github (public via lifecycle.development_status; private via the deleted_from_github unknowns code) while remaining counted, as for earlier deleted card entries."
+      "note": "Weekly refresh: added 2 new private repositories under the strict private boundary. 15 entries (9 public, 6 private) return 404 from the GitHub API and are recorded as deleted_from_github (public via lifecycle.development_status; private via the deleted_from_github unknowns code) while remaining counted, as for earlier deleted card entries."
+    },
+    {
+      "observed_date": "2026-12-18",
+      "standing": "canonical_repository_inventory",
+      "public_count": 34,
+      "private_count": 67,
+      "included_count": 101,
+      "excluded_count": 0,
+      "added_since_card_count": 9,
+      "evidence": "https://api.github.com/user/repos?affiliation=owner&visibility=all",
+      "note": "Correction to the 2026-12-14 note, whose markers were not applied. A read-only per-repository API check of all 101 entries found 17 returning 404: arscontexta-1 and claw-code (marked since 2026-10-13) plus the 9 public and 6 private entries the 2026-12-14 note counts. The owner listing returned the other 84 and none of the 17. Those 15 are now marked deleted_from_github (public via lifecycle.development_status; private via the deleted_from_github unknowns code) and remain counted."
     }
   ],
   "inventory_authority": {
