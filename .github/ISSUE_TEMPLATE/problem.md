@@ -15,5 +15,4 @@ about: Something is broken or behaves differently than expected
 
 ## Evidence
 
-<!-- Logs, commands run, permalinks. Label guesses as guesses.
-Link issues and PRs inline, as [owner/repo #N](https://github.com/owner/repo/issues/N). -->
+<!-- Logs, commands run, permalinks. Label guesses as guesses. Link issues and PRs inline. -->

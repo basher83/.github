@@ -13,4 +13,4 @@ about: A feature, cleanup, or task to do
 
 ## Links
 
-<!-- Link issues and PRs inline, as [owner/repo #N](https://github.com/owner/repo/issues/N). -->
+<!-- Link issues and PRs inline. -->

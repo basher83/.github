@@ -13,8 +13,8 @@ about: A question to decide now or later
 
 ## Decide by
 
-<!-- What this blocks, or what event should wake it. -->
+<!-- What this blocks, or when to revisit it. -->
 
 ## Links
 
-<!-- Link issues and PRs inline, as [owner/repo #N](https://github.com/owner/repo/issues/N). -->
+<!-- Link issues and PRs inline. -->
