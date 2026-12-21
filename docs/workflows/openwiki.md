@@ -38,7 +38,7 @@ One run at a time per calling repository. Step names match the Actions UI.
    commit it last documented.
 2. **Connect to tailnet** as `tag:ci` and ping the host `agents`.
 3. **Set up Node.js** 26.
-4. **Install OpenWiki** 0.9.0, with `mermaid` and `jsdom` for diagram validation.
+4. **Install OpenWiki** 0.11.0, with `mermaid` and `jsdom` for diagram validation.
 5. **Run OpenWiki**: `openwiki code --update --print` against Aperture's OpenAI-compatible
    Responses API. The step may fail without stopping the job, so steps 6 to 9 still run on
    whatever it wrote.
@@ -57,7 +57,7 @@ One run at a time per calling repository. Step names match the Actions UI.
 | The two required secrets | 2 | The calling repository's Actions secrets |
 | `tag:ci` may reach the host `agents` | 2, 5 | Tailscale policy, readable with `tscli get policy --json` |
 | Aperture serves `model-id` | 5 | Aperture |
-| OpenWiki 0.9.0 | 4, 5 | Upstream [OpenWiki](https://www.npmjs.com/package/openwiki) |
+| OpenWiki 0.11.0 | 4, 5 | Upstream [OpenWiki](https://www.npmjs.com/package/openwiki) |
 | "Allow GitHub Actions to create and approve pull requests" is on | 8 | The calling repository's admin, under Settings > Actions > General |
 
 ## When it fails
@@ -66,7 +66,7 @@ One run at a time per calling repository. Step names match the Actions UI.
   the Tailscale policy for `tag:ci`. Step 8 is skipped, so an open `openwiki/update` pull request
   is left unchanged.
 - If **Run OpenWiki** fails, then read its log. A model or gateway error points to `model-id` and
-  Aperture. An error raised inside OpenWiki points to upstream OpenWiki 0.9.0. Either way step 8
+  Aperture. An error raised inside OpenWiki points to upstream OpenWiki 0.11.0. Either way step 8
   still opens or refreshes the pull request with what step 5 wrote, and step 10 fails the job.
 - If **Create OpenWiki update pull request** fails with "GitHub Actions is not permitted to create
   or approve pull requests", then the calling repository's admin turns that setting on.
