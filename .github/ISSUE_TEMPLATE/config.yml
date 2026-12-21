@@ -1,0 +1,3 @@
+# Defaults for every basher83 repository without its own ISSUE_TEMPLATE folder.
+# Blank issues stay open: the templates guide, they do not gate.
+blank_issues_enabled: true
