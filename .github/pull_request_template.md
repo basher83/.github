@@ -22,4 +22,4 @@
 
 ## Not proven
 
-<!-- Each claim about this change that no check proves, one sentence each, with the reason if its check could not run. Name the gap and stop. A gap here blocks the merge. -->
+<!-- Each claim about this change that no check proves, one sentence each, with the reason if its check could not run. Name the gap and stop. A gap here blocks the merge until it is proven or the operator clears it. A deploy step that is left goes under Scope. -->
