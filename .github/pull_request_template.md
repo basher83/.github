@@ -22,4 +22,4 @@
 
 ## Not proven
 
-<!-- Each thing still unproven that CI will not check here, what would prove it, and whether that has to happen before the merge. -->
+<!-- Each claim about this change that no check proves, one sentence each, with the reason if its check could not run. Name the gap and stop. A gap here blocks the merge. -->
