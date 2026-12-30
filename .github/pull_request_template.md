@@ -18,4 +18,8 @@
 
 ## Verification
 
-<!-- A report a tool wrote goes in the Artifacts tab, unedited. Give the verdict here and link the artifact. -->
+<!-- Only what was checked, and the result. A report a tool wrote goes in the Artifacts tab, unedited. Give the verdict here and link the artifact. -->
+
+## Not proven
+
+<!-- Each thing still unproven that CI will not check here, what would prove it, and whether that has to happen before the merge. -->
