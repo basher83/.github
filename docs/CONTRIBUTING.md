@@ -528,35 +528,8 @@ Before submitting your pull request:
 
 ### Pull Request Template
 
-When creating your pull request, include:
-
-```markdown
-## Description
-Brief description of changes and motivation.
-
-## Type of Change
-- [ ] New workflow
-- [ ] Workflow improvement
-- [ ] Bug fix
-- [ ] Documentation update
-- [ ] Breaking change
-
-## Testing Performed
-- [ ] Tested with [project-type] projects
-- [ ] Validated error handling
-- [ ] Performance tested
-- [ ] Security reviewed
-
-## Related Issues
-Closes #123
-Related to #456
-
-## Breaking Changes
-None / Describe any breaking changes
-
-## Additional Notes
-Any additional context or considerations
-```
+GitHub fills in [the template](../.github/pull_request_template.md). It opens with what you tested and what is still
+unproven. Link related issues under `## Scope`, and name a breaking change under `## Blast Radius`.
 
 ### Review Process
 

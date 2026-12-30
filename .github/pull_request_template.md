@@ -1,8 +1,8 @@
-<!-- Keep it a one-minute read. The proof comes first, then the reasoning. Delete any heading that has nothing to say. Link issues and PRs inline. -->
+<!-- Keep it a one-minute read. Facts come first and reasoning last. Delete any heading that has nothing to say. Link issues and PRs inline. -->
 
 ## Verification
 
-<!-- Only what was checked, and the result. A report a tool wrote goes in the Artifacts tab, unedited. Give the verdict here and link the artifact. -->
+<!-- Only what was checked, and the result. Nothing checked: say so. A report a tool wrote goes in the Artifacts tab, unedited. Give the verdict here and link the artifact. -->
 
 ## Not proven
 
@@ -12,11 +12,11 @@
 
 <!-- Where the checks ran, such as a cloud session, MacBook Pro, Mac Studio, or GitHub runner. Add a version or commit only when a result depends on it. Several places: one line each, with the checks that ran there. -->
 
-## Why
-
 ## What changed
 
 ## Scope
+
+## Why
 
 ## Tradeoffs
 
