@@ -89,5 +89,5 @@ See our [detailed roadmap](ROADMAP.md) for upcoming features and current progres
 
 ## Repository management inventory
 
-The inventory that was in `portfolio/` is now in
-[portfolio-governance](https://github.com/basher83/portfolio-governance/blob/main/portfolio/README.md).
+[portfolio-governance](https://github.com/basher83/portfolio-governance/blob/main/portfolio/README.md) records what
+each repository is, and which shared presets, workflows and checks it uses. It was in `portfolio/` here until 2026-12-30.
