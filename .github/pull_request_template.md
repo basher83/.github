@@ -10,7 +10,7 @@
 
 ## Environment
 
-<!-- Where the checks ran, such as a cloud session, MacBook Pro, Mac Studio, or GitHub runner. Add a version or commit only when a result depends on it. Several places: one line each, with the checks that ran there. -->
+<!-- Where the checks ran and by whom. One line per place and checker, such as "Cloud session, by the author: unit tests" and "Mac Studio, by a separate agent: evals". The author is whoever wrote the change, or the agent whose subagents wrote it. A separate agent had no hand in it. Others are "by the operator" and "by CI". Say who on every line. Add a version or commit only when a result depends on it. -->
 
 ## What changed
 
