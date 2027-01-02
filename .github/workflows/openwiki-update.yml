@@ -89,7 +89,7 @@ jobs:
         # Only after OpenWiki actually ran: a skipped run (tailnet or install failure)
         # would otherwise reset an open openwiki/update PR to the bare checkout.
         if: ${{ !cancelled() && (steps.openwiki.outcome == 'success' || steps.openwiki.outcome == 'failure') }}
-        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
+        uses: peter-evans/create-pull-request@9f65713476493cc4f5e5936bffc153e912e103d6 # v8
         with:
           add-paths: ${{ steps.paths.outputs.list }}
           branch: openwiki/update
