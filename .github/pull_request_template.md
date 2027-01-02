@@ -10,7 +10,7 @@
 
 ## Environment
 
-<!-- Where the checks ran and by whom. One line per place and checker, such as "Cloud session, by the author: unit tests" and "Mac Studio, by a separate agent: evals". The author is whoever wrote the change, and a separate agent had no hand in it. Others are "by the operator" and "by CI". Never leave out "by the author". Add a version or commit only when a result depends on it. -->
+<!-- Where the checks ran and by whom. One line per place and checker, such as "Cloud session, by the author: unit tests" and "Mac Studio, by a separate agent: evals". The author is whoever wrote or directed the change, and a separate agent did neither. Others are "by the operator" and "by CI". Never leave out "by the author". Add a version or commit only when a result depends on it. -->
 
 ## What changed
 
